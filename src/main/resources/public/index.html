@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meu Clima</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Meu Clima</h1>
+      <p class="muted">Busque a Temperatura Atual de Qualquer Cidade Do Mundo</p>
+    </header>
+
+    <section class="card">
+      <form id="form" class="form">
+        <label class="label" for="city">Cidade</label>
+        <div class="row">
+          <input id="city" class="input" type="text" placeholder="Ex.: São Paulo" autocomplete="off" required />
+          <button id="btn" class="button" type="submit">Pesquisar</button>
+        </div>
+        <div id="status" class="muted" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="result" class="card" style="display:none;">
+      <div class="resultTop">
+        <div>
+          <div id="place" class="place"></div>
+          <div id="coords" class="muted"></div>
+        </div>
+        <div id="temp" class="temp"></div>
+      </div>
+      <div class="meta">
+        <span id="time" class="pill"></span>
+        <span id="wind" class="pill"></span>
+      </div>
+    </section>
+
+    <section id="error" class="card error" style="display:none;"></section>
+
+    <footer class="footer muted">
+      Desenvolvido Por : <code> Isac Oliveira by AI.</code>
+    </footer>
+  </main>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

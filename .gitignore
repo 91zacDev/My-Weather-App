@@ -1,0 +1,42 @@
+# Maven / Java build outputs
+/target/
+*.class
+
+# Logs
+*.log
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# IDEs
+/.vscode/
+/.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary / backups
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+
+# Maven wrapper (ignore dir if you don't use it; keep scripts if you add them later)
+/.mvn/
+!mvnw
+!mvnw.cmd
+
+# (Optional) Environment / secrets files
+.env
+.env.*
+!.env.example
